@@ -1,0 +1,20 @@
+# 忽略 C 語言編譯出來的執行檔
+*.exe
+*.o
+*.out
+
+# 忽略 Python 暫存檔與虛擬環境
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# 忽略管線產生的金鑰與敏感檔案 (非常重要！)
+keys/
+aes_files/
+encrypt_input/
+decrypt_output/
+
+# 忽略 AI 餵食用的龐大合併檔
+project_context_merged.txt
